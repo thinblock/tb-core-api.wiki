@@ -1,4 +1,4 @@
-## Welcome to the ThinBlock's API WIKI!
+## Welcome to the ThinBlock's API Wiki!
 
 ThinBlock is an automation API for BlockChain. Its an API platform which extends the raw BlockChain's API giving developers the power of interacting with a user friendly API.
 
